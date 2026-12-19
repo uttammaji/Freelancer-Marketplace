@@ -25,6 +25,7 @@ npm install
 ```bash
 cd client
 npm install
+
 ```
 
 Configure the server and client environment variables using the provided `.env.example` files. Start the API and frontend from their respective directories:
