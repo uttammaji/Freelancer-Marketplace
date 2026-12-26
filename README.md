@@ -10,6 +10,7 @@ A full-stack freelance marketplace where clients can post projects and hire prof
 
 ## Project structure
 
+
 - `client/` — React web application
 - `server/` — Express API and real-time services
 
