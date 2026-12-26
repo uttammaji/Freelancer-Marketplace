@@ -4,6 +4,7 @@ A full-stack freelance marketplace where clients can post projects and hire prof
 
 ## Tech stack
 
+
 - **Frontend:** React, Vite, Tailwind CSS
 - **Backend:** Node.js, Express
 - **Data and services:** MongoDB, Redis, Cloudinary
